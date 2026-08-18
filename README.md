@@ -1,6 +1,8 @@
+
+
 # REST API + DASK
 
-Sample code demonstrating usage of DASK from FastAPI. Application queries parquet dataset using Dask APIs.
+Sample code demonstrating usage of DASK from FastAPI. Application queries parquet dataset using Dask APIs. The application expects the parquet dataset to be in `data/*.parquet`.
 
 Steps to run: 
 
